@@ -6,7 +6,7 @@ A standalone, mobile-first, swipe-based dating discovery application built for t
 
 - **Candidate:** Pushpendar Singh
 - **GitHub Repository:** https://github.com/PushpendarSingh23/Coy-SDE-Assignment
-- **Live Deployment URL:** _Pending Vercel deployment — will be updated immediately after production verification_
+- **Live Deployment URL:** https://coy-sde-assignment.vercel.app
 
 ---
 
