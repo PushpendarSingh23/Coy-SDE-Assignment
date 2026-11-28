@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+:root {
+  --coy-bg: #ffffff;
+  --coy-surface: #f6f4fa;
+  --coy-ink: #15121d;
+  --coy-muted: #6d6979;
+  --coy-border: #ece9f2;
+  --coy-rule: #ddd8e8;
+  --coy-pink: #ff3d81;
+  --coy-pink-strong: #d81e63;
+  --coy-pink-soft: #ffe4ef;
+  --coy-yellow: #ffe45c;
+  --coy-mint: #cbf4e0;
+  --coy-green: #0e8f48;
+  --coy-danger: #d92d3a;
+  --coy-danger-soft: #ffe4e8;
+}
+
+@theme inline {
+  --color-background: var(--coy-bg);
+  --color-foreground: var(--coy-ink);
+  --font-sans: var(--font-bricolage);
+}
+
+html,
+body {
+  background-color: var(--coy-bg);
+  color: var(--coy-ink);
+  font-family: var(--font-bricolage), system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  overflow-x: hidden;
+}
+
+.coy-card {
+  border: 2px solid var(--coy-ink);
+  box-shadow: 5px 5px 0 var(--coy-ink);
+}
+
+.coy-pill-btn {
+  border: 2px solid var(--coy-ink);
+  box-shadow: 3px 3px 0 var(--coy-ink);
+  transition: transform 140ms ease, box-shadow 140ms ease, background-color 140ms ease;
+}
+
+.coy-pill-btn:hover:not(:disabled) {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0 var(--coy-ink);
+}
+
+.coy-pill-btn:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 var(--coy-ink);
+}
+
+.coy-pill-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}

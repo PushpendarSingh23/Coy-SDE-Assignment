@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" width="400" height="480" role="img" aria-label="Illustrated portrait of Karan">
+  <defs>
+    <linearGradient id="bg-profile-17" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D7ECFF"/>
+      <stop offset="100%" stop-color="#c9def1"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="480" fill="url(#bg-profile-17)"/>
+  <circle cx="200" cy="240" r="164" fill="#FFFFFF" opacity="0.26"/>
+  <path d="M58 104 L82 68 L106 104 Z" fill="#FFFFFF" opacity="0.48"/>
+         <circle cx="330" cy="84" r="18" fill="#0E8F48" opacity="0.2"/>
+
+  <!-- Hair back -->
+  <path d="M138 198 C136 122 264 122 262 198 Z" fill="#17121D" stroke="#15121D" stroke-width="5"/>
+
+  <!-- Shoulders / Outfit -->
+  <path d="M84 480 C92 382 142 350 200 350 C258 350 308 382 316 480 Z" fill="#3A2E5C" stroke="#15121D" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M166 354 L200 390 L234 354" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-opacity="0.35" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Neck -->
+  <rect x="176" y="294" width="48" height="66" rx="20" fill="#965a31" stroke="#15121D" stroke-width="5"/>
+
+  <!-- Ears -->
+  <circle cx="138" cy="222" r="15" fill="#A86C43" stroke="#15121D" stroke-width="5"/>
+  <circle cx="262" cy="222" r="15" fill="#A86C43" stroke="#15121D" stroke-width="5"/>
+  
+
+  <!-- Head -->
+  <rect x="140" y="144" width="120" height="158" rx="58" fill="#A86C43" stroke="#15121D" stroke-width="5.5"/>
+
+  <!-- Cheeks -->
+  <ellipse cx="164" cy="244" rx="12" ry="7" fill="#FF3D81" opacity="0.22"/>
+  <ellipse cx="236" cy="244" rx="12" ry="7" fill="#FF3D81" opacity="0.22"/>
+
+  <!-- Beard -->
+  <path d="M144 238 C146 286 174 306 200 306 C226 306 254 286 256 238 C246 256 226 266 200 266 C174 266 154 256 144 238 Z" fill="#17121D" opacity="0.88"/>
+
+  <!-- Eyes & Brows -->
+  <path d="M160 200 Q173 193 186 199" fill="none" stroke="#15121D" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M214 199 Q227 193 240 200" fill="none" stroke="#15121D" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="173" cy="218" r="6.5" fill="#15121D"/>
+  <circle cx="227" cy="218" r="6.5" fill="#15121D"/>
+  <circle cx="175" cy="216" r="2" fill="#FFFFFF"/>
+  <circle cx="229" cy="216" r="2" fill="#FFFFFF"/>
+
+  <!-- Nose -->
+  <path d="M200 218 L195 240 Q200 245 206 242" fill="none" stroke="#15121D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Smile -->
+  <path d="M182 260 Q200 276 218 260" fill="none" stroke="#15121D" stroke-width="4.5" stroke-linecap="round"/>
+
+  <!-- Glasses -->
+  
+
+  <!-- Hair front -->
+  <path d="M138 196 C140 128 260 128 262 196 C244 166 206 164 186 182 C166 168 150 176 138 196 Z" fill="#17121D" stroke="#15121D" stroke-width="5" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" width="400" height="480" role="img" aria-label="Illustrated portrait of Niharika">
+  <defs>
+    <linearGradient id="bg-profile-16" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE45C"/>
+      <stop offset="100%" stop-color="#f1d64e"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="480" fill="url(#bg-profile-16)"/>
+  <circle cx="200" cy="240" r="164" fill="#FFFFFF" opacity="0.26"/>
+  <rect x="46" y="72" width="38" height="38" rx="12" transform="rotate(-12 65 91)" fill="#FFFFFF" opacity="0.5"/>
+         <circle cx="336" cy="96" r="20" fill="#FF3D81" opacity="0.22"/>
+
+  <!-- Hair back -->
+  <path d="M132 196 C128 112 272 112 268 196 C282 265 278 338 256 368 C236 335 164 335 144 368 C122 338 118 265 132 196 Z" fill="#1B1522" stroke="#15121D" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- Shoulders / Outfit -->
+  <path d="M84 480 C92 382 142 350 200 350 C258 350 308 382 316 480 Z" fill="#D81E63" stroke="#15121D" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M166 354 L200 390 L234 354" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-opacity="0.35" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Neck -->
+  <rect x="176" y="294" width="48" height="66" rx="20" fill="#be8356" stroke="#15121D" stroke-width="5"/>
+
+  <!-- Ears -->
+  <circle cx="138" cy="222" r="15" fill="#D09568" stroke="#15121D" stroke-width="5"/>
+  <circle cx="262" cy="222" r="15" fill="#D09568" stroke="#15121D" stroke-width="5"/>
+  <g fill="#FFE45C" stroke="#15121D" stroke-width="3.5">
+         <circle cx="136" cy="242" r="7"/>
+         <circle cx="264" cy="242" r="7"/>
+       </g>
+
+  <!-- Head -->
+  <rect x="140" y="144" width="120" height="158" rx="58" fill="#D09568" stroke="#15121D" stroke-width="5.5"/>
+
+  <!-- Cheeks -->
+  <ellipse cx="164" cy="244" rx="12" ry="7" fill="#FF3D81" opacity="0.22"/>
+  <ellipse cx="236" cy="244" rx="12" ry="7" fill="#FF3D81" opacity="0.22"/>
+
+  <!-- Beard -->
+  
+
+  <!-- Eyes & Brows -->
+  <path d="M160 200 Q173 193 186 199" fill="none" stroke="#15121D" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M214 199 Q227 193 240 200" fill="none" stroke="#15121D" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="173" cy="218" r="6.5" fill="#15121D"/>
+  <circle cx="227" cy="218" r="6.5" fill="#15121D"/>
+  <circle cx="175" cy="216" r="2" fill="#FFFFFF"/>
+  <circle cx="229" cy="216" r="2" fill="#FFFFFF"/>
+
+  <!-- Nose -->
+  <path d="M200 218 L195 240 Q200 245 206 242" fill="none" stroke="#15121D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Smile -->
+  <path d="M182 260 Q200 276 218 260" fill="none" stroke="#15121D" stroke-width="4.5" stroke-linecap="round"/>
+
+  <!-- Glasses -->
+  
+
+  <!-- Hair front -->
+  <path d="M138 194 C144 134 256 134 262 194 C242 168 214 164 200 178 C186 164 158 168 138 194 Z" fill="#1B1522" stroke="#15121D" stroke-width="5" stroke-linejoin="round"/>
+</svg>
