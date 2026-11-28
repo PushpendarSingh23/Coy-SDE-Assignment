@@ -1,5 +1,8 @@
-import "dotenv/config";
+import { config } from "dotenv";
 import { eq, sql } from "drizzle-orm";
+
+config({ path: ".env.local" });
+config();
 import { getDb, type AppDatabase } from "./index";
 import { swipes, users } from "./schema";
 import { DEMO_USER_SEED, SEED_PROFILES, type SeedProfile } from "./seed-data";

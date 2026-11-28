@@ -1,5 +1,8 @@
-import "dotenv/config";
+import { config } from "dotenv";
 import fs from "node:fs";
+
+config({ path: ".env.local" });
+config();
 import path from "node:path";
 import { sql } from "drizzle-orm";
 import { getDb } from "./index";
